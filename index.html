@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> NUESTRA HISTORIA❤️ </title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+html{
+    scroll-behavior:smooth;
+}
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+    180deg,
+    #fff9fb,
+    #fef6f8,
+    #fdf2f5,
+    #fffdfd
+    );
+    overflow-x:hidden;
+    color:#5f5f5f;
+}
+.container{
+    text-align:center;
+    padding:50px 25px;
+}
+h1{
+    color:#7a5c4d;
+    font-size:2.2rem;
+    margin-bottom:10px;
+}
+h2{
+    font-size:1.4rem;
+}
+h2{
+    color:#a67b5b;
+    font-weight:400;
+}
+.card{
+    max-width:950px;
+    margin:50px auto;
+    text.align:center;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(12px);
+    padding:50px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.4);
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+p{
+    line-height:1.9;
+    color:#555;
+    font-size:1.2rem;
+}
+button{
+    border:none;
+    padding:15px 30px;
+    margin:10px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+.si{
+    background:linear-gradient(
+    135deg,
+    #ff7eb3,
+    #ff5c8a
+    );
+    color:white;
+}
+
+.tiempo{
+    background:#fff0f6;
+    color:#d63384;
+}
+button:hover{
+    transform:scale(1.05);
+}
+#respuesta{
+    margin-top:30px;
+    font-size:20px;
+    color:#d63384;
+    font-weight:bold;
+}
+.corazon{
+    position:fixed;
+    color:#ff4d88;
+    animation:flotar 8s linear infinite;
+    opacity:0.7;
+}
+</style>
+ <style>
+
+@keyframes flotar{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+.portada{
+    text-align:center;
+    margin:60px auto;
+    max-width:900px;
+    padding:0 20px;
+}
+
+.portada img{
+    width:100%;
+    max-width:850px;
+    max-height:600px;
+    object-fit:cover;
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+    
+.contador{
+    max-width: 500px;
+    margin:30px auto;
+    text-align: center;
+    padding: 20px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contador h3{
+    color:#7a5c4d;
+}
+#dias{
+    font-size: 22px;
+    font-weight:bold;
+    color:#a67b5b;
+}
+.frase{
+    margin-top:20px;
+    font-size:1.3rem;
+    color:#a67b5b;
+    font-style:italic;
+}
+.galeria{
+    text-align:center;
+    margin:60px auto;
+    max-width:1000px;
+}
+
+.fotos{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.fotos img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:15px;
+    display:block;
+    transition:.4s;
+}
+.fotos div{
+    background:#fff;
+    padding:10px;
+    border: 1px solid #ffe4ef; 
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:0.4s;
+    overflow:hidden;
+}
+.fotos div:hover{
+    transform:translateY(-8px);
+}
+
+.fotos p{
+    text-align:center;
+    margin-top:10px;
+    color:#7a5c4d;
+    font-style:italic;
+}
+
+.fotos img:hover{
+    transform:scale(1.05);
+}
+.final{
+    text-align:center;
+    padding:60px 20px;
+    font-size:28px;
+    color:#d63384;
+    font-weight:bold;
+}
+.subtitulo-galeria{
+    color:#a67b5b;
+    font-style:italic;
+    max-width:700px;
+    margin:0 auto 30px auto;
+}
+
+.fotos p{
+    color:#7a5c4d;
+    margin-top:10px;
+    font-style:italic;
+}
+.linea-tiempo{
+    max-width:800px;
+    margin:50px auto;
+}
+
+.evento{
+    position:relative;
+    background:white;
+    margin:20px 0;
+    padding:25px 25px 25px 50px;
+    border-left:6px solid #d63384;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+.evento::before{
+    content:"❤️";
+    position:absolute;
+    left:15px;
+    top:25px;
+}
+.bienvenida{
+    min-height:100vh;
+    background:linear-gradient(
+    135deg,
+    #ffeaf3,
+    #fff6f9,
+    #fefcff
+    );
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.bienvenida p{
+    max-width:500px;
+}
+.latido{
+    animation:latido 1.5s infinite;
+    font-weight:bold;
+    color:#d63384;
+}
+
+@keyframes latido{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+.razones{
+    margin-top:40px;
+    padding:25px;
+    background:#fff8fb;
+    border-radius:20px;
+}
+.admiro{
+    margin-top:40px;
+    padding:25px;
+    background:#fff8fb;
+    border-radius:20px;
+}
+@media (max-width:768px){
+
+.container{
+    padding:30px 15px;
+}
+
+.card{
+    margin:20px;
+    padding:25px;
+}
+
+.contador{
+    margin:20px;
+}
+
+h1{
+    font-size:2rem;
+}
+
+h2{
+    font-size:1.3rem;
+}
+
+p{
+    font-size:1rem;
+}
+
+button{
+    width:100%;
+    margin:10px 0;
+}
+
+.fotos img{
+    width:100%;
+    height:auto;
+}
+}
+section{
+    padding:20px 0;
+}
+
+.portada,
+.linea-tiempo,
+.galeria,
+.card,
+.final{
+    animation:aparecer 1s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.momento{
+    max-width:800px;
+    margin:50px auto;
+    text-align:center;
+    padding:30px;
+}
+.corazon-principal{
+    font-size:90px;
+    animation:latido 2s infinite;
+    filter:drop-shadow(
+    0 0 15px rgba(255,105,180,.3)
+    );
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    text-align:center;
+    margin:0 auto 15px auto;
+}
+.bienvenida > *{
+    text-align:center;
+}
+.bienvenida h1{
+    font-size:3rem;
+    color:#d63384;
+    margin-bottom:10px;
+    width:100%;
+    text-align:center;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.subtitulo{
+    color:#a67b5b;
+    font-style:italic;
+    margin-bottom:25px;
+}
+
+.mensaje-bienvenida{
+    max-width:500px;
+    margin:auto;
+}
+
+.flecha{
+    font-size:40px;
+    color:#d63384;
+    margin-top:30px;
+    animation:subirBajar 1.5s infinite;
+}
+
+.desliza{
+    color:#a67b5b;
+    font-size:0.95rem;
+}
+@keyframes subirBajar{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(10px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+.nota-especial{
+    max-width:700px;
+    margin:40px auto;
+    background:#fff7fb;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    color:#d63384;
+    font-style:italic;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+.menu{
+    position:fixed;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(10px);
+    padding:12px 25px;
+    border-radius:50px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:999;
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#a67b5b;
+    font-weight:500;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#d63384;
+    transform:translateY(-2px);
+}
+@media (max-width:480px){
+    .menu{
+    width:90%;
+    padding:12px;
+    gap:8px;
+    font-size:0.75rem;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+    .menu{
+    position:fixed;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(10px);
+    padding:12px 25px;
+    border-radius:50px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:999;
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#a67b5b;
+    font-weight:500;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#d63384;
+    transform:translateY(-2px);
+}
+
+.bienvenida h1{
+    font-size:2.2rem;
+}
+
+.corazon-principal{
+    font-size:70px;
+}
+
+.card{
+    padding:20px;
+}
+
+.portada img{
+    border-radius:20px;
+}
+
+.fotos{
+    grid-template-columns:1fr;
+}
+
+button{
+    width:100%;
+}
+
+.final{
+    font-size:22px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<nav class="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#galeria">Recuerdos</a>
+    <a href="#carta">Carta</a>
+    <a href="#final">Final</a>
+</nav>
+<div class="bienvenida" id="inicio">
+
+    <div class="corazon-principal">❤️</div>
+
+    <p class="frase-superior">
+        Para la persona que marcó una parte muy importante de mi vida
+    </p>
+
+    <h1>Nuestra Historia</h1>
+
+    <p class="subtitulo">
+        Algunas historias terminan...
+        otras encuentran el camino para volver a comenzar.
+    </p>
+
+    <p class="mensaje-bienvenida">
+        Hoy quiero invitarte a recorrer algunos recuerdos,
+        sentimientos y palabras que nacen desde lo más sincero de mi corazón.
+    </p>
+
+    <div class="flecha">↓</div>
+
+    <p class="desliza">
+        Desliza para descubrir esta historia ❤️
+    </p>
+
+</div>
+<div class="container">
+<h1>Mi amor ❤️ </h1>
+<h2>Una historia que aún significa mucho para mí</h2>   
+</div>
+
+<div class="contador">
+    <h3>Desde el 19 de septiembre de 2021.</h3>
+    <p id="dias"></p>
+    <p style="font-style:italic; color: #a67b5b;">
+    Cada dia contigo ha sido una pagina más de nuestra historia❤️
+ </p>
+</div>
+<div class="portada">
+    <img src="portada.jpg" alt="Laura Tatiana Mena y Yeiler Jamir Gil">
+    <p class="latido">
+        Gracias por cada recuerdo❤️
+    </p>
+    <p class="frase">
+        "De todas las historias que he vivido,mi favorita siempre ha sido la nuestra❤️"
+    </p>
+</div>
+<h2 style="margin-top: 40px; text-align:center;">
+    Nuestra historia no es solo un recuerdo❤️
+</h2>
+<div class="linea-tiempo" id="historia">
+
+<div class="evento">
+<h3>19 Septiembre 2021 ❤️</h3>
+<p>El día en que comenzó nuestra historia y ya hoy son 1740 dias.</p>
+</div>
+
+<div class="evento">
+<h3>Primeras aventuras ✨</h3>
+<p>Momentos simples que se convirtieron en recuerdos inolvidables.</p>
+</div>
+
+<div class="evento">
+<h3>Hoy ❤️</h3>
+<p>Sigo creyendo que nuestra historia merece otro capítulo.</p>
+</div>
+
+</div>
+
+<div class="galeria" id="galeria">
+
+<h2>Nuestros recuerdos más bonitos ❤️</h2>
+
+<p class="subtitulo-galeria">
+Cada fotografía guarda una parte de nuestra historia,
+una historia que aún quiero seguir escribiendo contigo ❤️
+</p>
+
+<div class="fotos">
+
+<div>
+<img src="foto1.jpg" alt="">
+<p>Uno de mis recuerdos favoritos contigo ❤️</p>
+</div>
+
+<div>
+<img src="foto2.jpg" alt="">
+<p>Momentos simples que hicieron feliz mi corazón ❤️</p>
+</div>
+
+<div>
+<img src="foto3.jpg" alt="">
+<p>Tu sonrisa siempre será especial para mí ❤️</p>
+</div>
+
+<div>
+<img src="foto4.jpg" alt="">
+<p>Una historia que aún vale la pena seguir escribiendo ❤️</p>
+</div>
+
+<div>
+<img src="foto5.jpg" alt="">
+<p>Gracias por todo lo que has hecho por mi❤️</p>
+</div>
+
+<div>
+<img src="foto6.jpg" alt="">
+<p>Eres mi todo❤️</p>
+</div>
+
+</div>
+
+</div>
+<div class="nota-especial">
+💌 Cada línea de esta página fue escrita pensando en ti.
+Cada recuerdo, cada fotografía y cada palabra tienen un lugar especial en mi corazón.
+</div>
+<div class="momento">
+
+<h2>✨ Antes de seguir... ✨</h2>
+
+<p>
+Cada fotografía que viste arriba representa un momento que guardo con cariño.
+
+No porque todo haya sido perfecto,
+sino porque cada instante formó parte de una historia que significó mucho para mí.
+
+Y si llegaste hasta aquí,
+es porque todavía hay algo más que quiero decirte.
+</p>
+
+</div>
+  <div class="card" id="carta"> 
+<p>
+Hola mi amor.
+</p>
+<p>
+Si llegaste hasta aquí es porque quería encontrar una forma diferente de hablarte, una que pudiera guardar cada palabra que siento.
+</p>
+<p>
+He pensado mucho en nosotros, en nuestras conversaciones, nuestras risas, nuestros sueños y todos esos momentos que hicieron que mi vida fuera más bonita contigo.
+</p>
+<p>
+Sé que hemos pasado por situaciones difíciles, pero también sé que las historias más valiosas son aquellas que se construyen con amor, paciencia y voluntad.
+</p>
+<p>
+Hoy no quiero hablar desde el orgullo ni desde el pasado. Quiero hablar desde el corazón.
+</p>
+<p>
+Porque todavía valoro lo que fuimos, lo que somos y lo que aún podríamos llegar a ser.
+</p>
+<div class="razones">
+
+<h2> Razones por las que sigo creyendo en nosotros.</h2>
+
+<p>✨ Porque contigo aprendí lo que significa amar de verdad.</p>
+
+<p>✨ Porque nuestras risas siguen siendo de mis recuerdos favoritos.</p>
+
+<p>✨ Porque aún veo un futuro bonito cuando pienso en ti.</p>
+
+<p>✨ Porque los errores pueden enseñarnos a construir algo mejor.</p>
+
+<p>✨ Porque sigues ocupando un lugar muy importante en mi corazón.</p>
+
+</div>
+<div class="admiro">
+
+<h2>Lo que más admiro de ti ❤️</h2>
+
+<p>✨ Tu forma de luchar por tus sueños.</p>
+
+<p>✨ La manera en que haces sonreír a las personas.</p>
+
+<p>✨ Tu corazón tan noble y sincero.</p>
+
+<p>✨ La persona increíble que eres cada día.</p>
+
+</div>
+<h2> ¿Volvemos a intentarlo? </h2>
+<button class="si" onclick="aceptar()">
+💖 Sí, quiero volver a intentarlo
+</button>
+<button class="tiempo" onclick="pensar()">
+🌷 Dame un poco más de tiempo
+</button>
+<div id="respuesta"></div>
+</div>
+<div class="final" id="final">
+
+Gracias por llegar hasta aquí ❤️
+
+<br><br>
+Si algún día vuelves a leer esta página,
+quiero que recuerdes que siempre vas a ocupar un lugar muy especial en mi corazón. ❤️
+
+<br><br>
+
+Con amor, TE AMO MUCHISIMO
+
+<br>
+
+Love of my life
+
+
+</div>
+<script>
+function aceptar(){
+
+document.getElementById("respuesta").innerHTML =
+"Gracias por abrir nuevamente tu corazón. ❤️";
+
+setTimeout(() => {
+window.open(
+"https://wa.me/573147092771?text=Hola%20amor%20❤️,%20leí%20toda%20la%20página%20y%20sí%20quiero%20volver%20a%20intentarlo.",
+"_blank"
+);
+},1500);
+
+}
+
+function pensar(){
+
+document.getElementById("respuesta").innerHTML =
+"Gracias por escucharme. Respetaré tu tiempo y tu decisión.";
+
+setTimeout(() => {
+window.open(
+"https://wa.me/3147092771?text=Hola%20amor%20🌷,%20leí%20toda%20la%20página%20y%20necesito%20un%20poco%20más%20de%20tiempo%20para%20pensar.",
+"_blank"
+);
+},1500);
+
+}
+
+const inicio = new Date("2021-09-19");
+
+const hoy = new Date();
+
+const diferencia = hoy - inicio;
+
+const dias = Math.floor(
+diferencia / (1000 * 60 * 60 * 24)
+);
+
+document.getElementById("dias").innerHTML =
+dias + " días juntos de historia ❤️";
+
+for(let i=0;i<25;i++){
+let heart=document.createElement("div");
+heart.classList.add("corazon");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+document.body.appendChild(heart);
+}
+</script>
+</body>
+</html> 
